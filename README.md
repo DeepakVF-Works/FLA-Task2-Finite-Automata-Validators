@@ -1,7 +1,7 @@
 # Finite Automata for Real-Time Validation
 
 **Course:** 21CSC301T Formal Language and Automata, CLA-2, Assessment Task 2
-**Student:** Deepak V. F. (RA2411026050015), B.Tech AIML 'A', III year
+**Student:** Deepak VF (RA2411026050015), B.Tech AIML 'A', III year
 **Faculty:** Dr. C. Gunasundari, SRM IST Tiruchirappalli
 
 This repo has DFAs/NFAs for three input-validation jobs you meet every day:
