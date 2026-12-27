@@ -19,6 +19,7 @@ strings, so the diagrams are backed by evidence, not just drawn.
 ## Run it
 
 ```bash
+cd FLA-Task2-Finite-Automata-Validators
 pip install pytest                      # only needed for the tests
 python -m fa_validators.cli             # every application, accept/reject table
 python -m fa_validators.cli email deepak@srm.c0m   # one string, full δ-trace
